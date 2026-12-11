@@ -30,7 +30,7 @@
 ### Option 1 — Download the EXE (recommended)
 
 1. Go to the [**Releases**](https://github.com/scitboss/Auto_Admin_Hunter/releases) page
-2. Download the latest `Patch_My_PC_Home_Updater.exe`
+2. Download the latest `Auto_Admin_Hunter.exe`
 3. Double-click to run — **no installation required** ✅
 
 ## ✨ Features
